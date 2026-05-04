@@ -5,7 +5,7 @@
 **Dissertation:** Characterising Preictal State Dynamics in Intracranial EEG
 Using a Multivariate Mahalanobis Distance Pipeline: A Single-Patient Analysis
 **Author:** Elil Sanjeev
-**Institution:** London School of Economics
+**Institution:** University College London
 **Degree:** iBSc Medical Science with Mathematics, Computers and Medicine
 **Year:** 2025–2026
 
